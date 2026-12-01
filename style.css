@@ -152,3 +152,15 @@ p{color:rgba(242,239,233,.72)}
 .grid-h{padding-bottom:3vh}.grid-h p{margin:0}
 @media (max-width:900px){.what-g,.inside{grid-template-columns:1fr}.pgrid,.steps{grid-template-columns:1fr 1fr}}
 @media (max-width:520px){.pgrid,.steps{grid-template-columns:1fr}}
+/* ===== la clé Rose (projet compagnon) ===== */
+.cle{padding:8vh 4vw;position:relative;z-index:1;display:grid;grid-template-columns:1fr 1fr;gap:4vw;align-items:center}
+.cle-art{display:flex;justify-content:center}
+.cle-svg{width:100%;max-width:360px;filter:drop-shadow(0 0 30px rgba(246,211,0,.15))}
+.cle-cur{animation:bl 1s steps(1) infinite}
+.cle-led-g{animation:pulseg 1.8s ease-in-out infinite}
+@keyframes pulseg{0%,100%{opacity:1}50%{opacity:.35}}
+.cle-led-r{animation:blinkr 3.2s steps(1) infinite}
+@keyframes blinkr{0%,92%{opacity:0}94%,98%{opacity:1}}
+.cle-foot{margin:18px 0 0;color:var(--acc)}.cle-foot span{font:clamp(22px,2.4vw,32px)/1 "Anton",Impact,sans-serif;color:#f2efe9;margin-left:4px}
+@media (max-width:900px){.cle{grid-template-columns:1fr}.cle-art{order:-1}}
+@media (prefers-reduced-motion:reduce){.cle-cur,.cle-led-g,.cle-led-r{animation:none}}

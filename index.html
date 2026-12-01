@@ -4,7 +4,7 @@
 <link rel="icon" type="image/png" sizes="32x32" href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAYAAABzenr0AAABE0lEQVR4XmNgGOmAkdQA+J/d+B+fHsap9SSZyUSqA6gNCLoW3cfX1x/F6wbNQGsUeUIhMnhDAOZzdB/v+PgUbwh48EujyMNCBFdIDL4QQPc5uo/RfYgOcKnHFRIDHgIseCMUCcB8TmwaIKQOBoZOCKCDwoQwFKH+Basw1BADBn8I4Ip7XD6GxT2h3DJo0gDOumDkloTooI9bG1z/w1I9sbUhLI0Ufb2Kt8Yd8FxAsD0AA7CQIBYQ8vngzwWEgHycEjhtyNjIgpUeTTtIdGgigwFPAxi1Icxn6ODhonsk+ZBYcwZfCMBAZJYFSiAsZ2AAxzmhkID5HEP/tBNYk9WAhwDOeMUVh6QCQiE2eEOAEBg25QAAleZot28yEdAAAAAASUVORK5CYII=">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Anton&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="style.css?v=1795751780">
+<link rel="stylesheet" href="style.css?v=1796115026">
 <style>html,body{background:#07070b;color:#f2efe9}:root{--acc:#F6D300;--acc-rgb:246,211,0}</style>
 <script type="importmap">{"imports":{"three":"./vendor/three.module.min.js"}}</script>
 </head><body>
@@ -103,6 +103,54 @@
   <span class="meta">&gt; pièces 157,94 € · ram 1 Go · ≈5 h</span>
 </a>
 </section>
+<section class="cle" id="cle">
+  <div class="cle-art"><svg class="cle-svg" viewBox="0 0 400 420" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="La clé Rose : un petit boîtier noir avec un écran, quatre boutons et deux voyants, relié en USB">
+  <defs>
+    <filter id="gled" x="-60%" y="-60%" width="220%" height="220%"><feGaussianBlur stdDeviation="4"/></filter>
+  </defs>
+  <!-- cable USB -->
+  <path d="M120 360 C 90 390, 70 400, 44 404" fill="none" stroke="#2a2a33" stroke-width="10" stroke-linecap="round"/>
+  <path d="M120 360 C 90 390, 70 400, 44 404" fill="none" stroke="#45454f" stroke-width="4" stroke-linecap="round"/>
+  <rect x="18" y="392" width="34" height="24" rx="3" fill="#0c0c12" stroke="#F6D300" stroke-width="2"/>
+  <rect x="24" y="399" width="8" height="10" fill="#45454f"/><rect x="36" y="399" width="8" height="10" fill="#45454f"/>
+  <!-- boitier -->
+  <rect x="78" y="70" width="244" height="296" rx="18" fill="#0c0c12" stroke="#F6D300" stroke-width="2.5"/>
+  <rect x="78" y="70" width="244" height="296" rx="18" fill="none" stroke="#F6D300" stroke-width="1" opacity=".25" transform="translate(0 3)"/>
+  <!-- ecran OLED -->
+  <rect x="104" y="96" width="192" height="104" rx="6" fill="#05120c" stroke="#1e3a2a" stroke-width="2"/>
+  <text x="116" y="120" font-family="monospace" font-size="13" fill="#5a6f62">Rose Launcher</text>
+  <text x="116" y="146" font-family="monospace" font-size="15" fill="#F6D300">&gt; Lancer Rose</text>
+  <text x="116" y="168" font-family="monospace" font-size="15" fill="#3f5a4b">&nbsp;&nbsp;Lancer (PC)</text>
+  <rect class="cle-cur" x="116" y="178" width="9" height="3" fill="#F6D300"/>
+  <!-- boutons en croix -->
+  <g fill="#17171f" stroke="#F6D300" stroke-width="2">
+    <circle cx="200" cy="244" r="17"/><circle cx="200" cy="330" r="17"/>
+    <circle cx="150" cy="287" r="17"/><circle cx="250" cy="287" r="17"/>
+  </g>
+  <g fill="#F6D300" font-family="monospace" font-size="11" text-anchor="middle">
+    <text x="200" y="248">▲</text><text x="200" y="334">▼</text>
+    <text x="150" y="291">←</text><text x="250" y="291">OK</text>
+  </g>
+  <!-- voyants -->
+  <circle cx="286" cy="300" r="7" fill="#19d27a" filter="url(#gled)" class="cle-led-g"/>
+  <circle cx="286" cy="300" r="5" fill="#19d27a" class="cle-led-g"/>
+  <circle cx="286" cy="330" r="6" fill="#3a1414"/>
+  <circle cx="286" cy="330" r="6" fill="#ff3b3b" class="cle-led-r"/>
+  <text x="300" y="304" font-family="monospace" font-size="10" fill="#5a6f62">ok</text>
+</svg></div>
+  <div>
+    <h2 data-hack>En bonus · la clé Rose</h2>
+    <p class="term log" id="scan2" aria-label="La clé : tu la branches, elle se fait passer pour un clavier et lance Rose toute seule"></p>
+    <ul class="parts6">
+      <li><b>Le geste</b> · tu la branches, tu cliques, Rose apparaît sur le bureau.</li>
+      <li><b>Le cerveau</b> · un Raspberry Pi Pico qui se fait passer pour un clavier.</li>
+      <li><b>L'écran</b> · un petit OLED pour choisir quoi lancer.</li>
+      <li><b>Les boutons</b> · haut, bas, OK, retour.</li>
+      <li><b>Les voyants</b> · vert, elle est prête ; rouge, elle tape.</li>
+    </ul>
+    <p class="cle-foot">&gt; pièces <span data-to="68.00">0 €</span> · fait main · lance Rose sur n'importe quel PC</p>
+  </div>
+</section>
 </main>
 <footer class="foot">
   <p class="reach">On en parle ?</p>
@@ -112,12 +160,13 @@
 <div class="scan" aria-hidden="true"></div>
 
 <script type="module">
-import { mount, stars, glitchLinks, codeRain, typeLines, decrypt, counters, scanLog } from './decks.js?v=1795751780';
+import { mount, stars, glitchLinks, codeRain, typeLines, decrypt, counters, scanLog } from './decks.js?v=1796115026';
 codeRain(document.getElementById('rain'));
 stars(document.getElementById('sky'), 34, '#F6D300');
 mount(document.getElementById('gpu'), 'rig', { dist: 10.5, camY: 5.5, scale: 1.15, spin: 0.0012, ry: -0.5, tilt: 0.15, follow: 'window' });
 document.querySelectorAll('canvas.m3d').forEach(c => mount(c, c.dataset.kind, { scale: +(c.dataset.scale||1), spin: 0.003, explode: c.classList.contains('explode') }));
 decrypt(); counters();
+scanLog(document.getElementById('scan2'), ['archek@key:~$ ./rose --plug', '[ok] clavier usb simule', '[ok] recherche de Rose...', '[ok] Rose lancee ~']);
 scanLog(document.getElementById('scan'), ['archek@deck:~$ lsdeck --all', '[ok] cerveau ...... raspberry pi', '[ok] ecran ........ 7 pouces hdmi tactile', '[ok] clavier ...... sans fil', '[ok] stockage ..... microsd', '[ok] energie ...... 10 000 mAh', '[ok] coque ........ boite a outils']);
 typeLines(document.getElementById('tty'), ['archek@deck:~$ sudo ./cyberdeck --build', '[ ok ] 4 modèles trouvés · pièces < 200 €', '[ .. ] prochain projet · 2026']);
 glitchLinks();
